@@ -1,0 +1,6 @@
+{
+  "name": "sync-timer",
+  "assets": {
+    "directory": "./dist"
+  }
+}
